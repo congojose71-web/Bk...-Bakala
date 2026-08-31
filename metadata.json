@@ -1,0 +1,6 @@
+{
+  "name": "BAKALA",
+  "description": "Plataforma de mobilidade urbana inteligente de Luanda conectando passageiros e motoristas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
